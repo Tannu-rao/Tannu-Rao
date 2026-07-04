@@ -1,16 +1,67 @@
-## Hi there 👋
+# Hi, I'm Tannu Rao 👋
 
-<!--
-**Tannu-rao/Tannu-Rao** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech in Metallurgical & Materials Engineering @ NIT Durgapur
 
-Here are some ideas to get you started:
+🧪 Passionate about Computational Materials Science, Data Analytics, and AI.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 💻 Skills & Tools
+
+### Languages
+- Python
+- C/C++
+
+### Data & Analytics
+- Microsoft Excel
+- NumPy *(Learning)*
+- Pandas *(Learning)*
+
+### Engineering & Simulation
+- LAMMPS
+- OVITO
+- Origin
+- ANSYS *(Learning)*
+
+### Development
+- Git
+- GitHub
+- VS Code
+
+---
+
+## 🌱 Currently Learning
+- Data Structures & Algorithms
+- SQL
+- Machine Learning
+- Data Analytics
+- Computational Materials Science
+
+---
+
+## 🚀 Current Focus
+- Python Development
+- AI for Materials Engineering
+- Data-Driven Applications
+
+---
+
+## 📂 Projects
+- 🔨 **METALLIX** *(In Progress)*
+- 📅 **ANALTIX** *(Planned)*
+- 📘 **Python Learning Repository**
+
+---
+
+## 🎯 2026 Goals
+- Build impactful AI & Data projects
+- Secure a Software/Data Internship
+- Strengthen Python & DSA
+- Apply AI in Computational Materials Science
+
+---
+
+## 📫 Connect With Me
+
+- **GitHub:** https://github.com/Tannu-rao
+- **LinkedIn:** https://www.linkedin.com/in/tannu-rao
